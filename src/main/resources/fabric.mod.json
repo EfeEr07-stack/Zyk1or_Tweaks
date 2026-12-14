@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zyk1or_tweaks",
+  "version": "${version}",
+  "name": "Zyk1or Tweaks",
+  "description": "Customizable client-side PvP utility with inventory scanning and sequential crystal placement.",
+  "authors": [
+    "Zyk1or"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.zyk1or.tweaks.Zyk1orTweaksClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
